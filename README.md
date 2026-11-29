@@ -18,13 +18,11 @@ Pasta pronta para publicação no GitHub Pages.
 4. Em **Build and deployment**, selecione **Deploy from a branch**.
 5. Escolha a branch `main`, pasta `/ (root)` e salve.
 
-## Inserir os checkouts depois
+## Checkouts configurados
 
-Abra `site-config.js` e preencha somente os dois campos abaixo:
+O arquivo `site-config.js` já contém os links definitivos:
 
-```js
-basicCheckoutUrl: "LINK_DO_PLANO_BASICO",
-completeCheckoutUrl: "LINK_DO_PLANO_COMPLETO"
-```
+- Plano Básico: R$ 19,90.
+- Plano Completo: R$ 24,90.
 
-Depois, envie o arquivo atualizado novamente ao GitHub. Os botões serão conectados automaticamente.
+Depois de publicar no GitHub Pages, os botões direcionarão automaticamente para os respectivos checkouts.
